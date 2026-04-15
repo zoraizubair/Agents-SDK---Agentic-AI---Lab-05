@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.env
+
+shared/.DS_Store
+agents/.DS_Store
+.DS_Store
+02_support_agent
+03_devops_agent
+04_ecommerce_multiagent
+05_banking_guarded_agent
+guardrails
+schemas
+tools
